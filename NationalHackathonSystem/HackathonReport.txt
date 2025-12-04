@@ -1,0 +1,245 @@
+======= HACKATHON REPORT =======
+
+----------------------------------
+Team ID: 101
+Name: Cyber Teens
+University: UTM
+Category: Cybersecurity
+Status: Kicked Out
+Competitors:
+   S10004,diyana.rahim@uni.my,112345678,true,101
+   S10006,farah.nasir@uni.my,183322110,false,101
+   S10007,ganesh.kumar@uni.my,178899001,true,101
+   S10008,hazim.karim@uni.my,139988776,false,101
+Scores:
+   Judge: Judge, Creativity: 2, Technical: 6, Teamwork: 5, Presentation: 5, Overall: 4.5
+Average Score: 4.5
+
+
+----------------------------------
+Team ID: 102
+Name: AI Vision
+University: UKM
+Category: Artificial Intelligence
+Status: Active
+Competitors:
+Scores:
+   Judge: Judge, Creativity: 4, Technical: 7, Teamwork: 2, Presentation: 2, Overall: 3.75
+Average Score: 3.75
+
+
+----------------------------------
+Team ID: 103
+Name: Data Pioneers
+University: USM
+Category: Data Science
+Status: Removed
+Competitors:
+Scores:
+   Judge: Judge, Creativity: 1, Technical: 1, Teamwork: 5, Presentation: 7, Overall: 3.5
+Average Score: 3.5
+
+
+----------------------------------
+Team ID: 104
+Name: Quantum Hackers
+University: UMS
+Category: Cybersecurity
+Status: Active
+Competitors:
+   S10009,izzah.malik@uni.my,146677889,false,104
+   S10010,jason.ong@uni.my,127788991,false,104
+   S10012,li.hui@uni.my,115566443,false,104
+   S10014,nurul.safiah@uni.my,166122334,false,104
+Scores:
+   Judge: Judge, Creativity: 5, Technical: 7, Teamwork: 4, Presentation: 2, Overall: 4.5
+Average Score: 4.5
+
+
+----------------------------------
+Team ID: 105
+Name: Web Masters
+University: UiTM
+Category: Web Development
+Status: Active
+Competitors:
+   S10011,kelly.liew@uni.my,194433221,true,105
+   S10013,michael.tan@uni.my,131212121,false,105
+Scores:
+   Judge: Judge, Creativity: 2, Technical: 6, Teamwork: 5, Presentation: 8, Overall: 5.25
+Average Score: 5.25
+
+
+----------------------------------
+Team ID: 106
+Name: Pixel Coders
+University: MMU
+Category: Mobile Applications
+Status: Active
+Competitors:
+Scores:
+   Judge: Judge, Creativity: 6, Technical: 2, Teamwork: 9, Presentation: 5, Overall: 5.5
+Average Score: 5.5
+
+
+----------------------------------
+Team ID: 107
+Name: Smart Solutions
+University: UMK
+Category: Artificial Intelligence
+Status: Removed
+Competitors:
+Scores:
+   Judge: Judge, Creativity: 4, Technical: 4, Teamwork: 8, Presentation: 2, Overall: 4.5
+Average Score: 4.5
+
+
+----------------------------------
+Team ID: 109
+Name: Tech Visionaries
+University: UUM
+Category: Artificial Intelligence
+Status: Active
+Competitors:
+Scores:
+   Judge: Judge, Creativity: 6, Technical: 2, Teamwork: 9, Presentation: 6, Overall: 5.75
+Average Score: 5.75
+
+
+----------------------------------
+Team ID: 110
+Name: Secure Minds
+University: UNITEN
+Category: Cybersecurity
+Status: Active
+Competitors:
+   S10020,lily106@segi4u.my,148049192,false,110
+   S10021,syahir.azman@segi4u.my,147627360,false,110
+   S10026,hannah.tan@segi4u.my,145518199,true,110
+Scores:
+   Judge: Judge, Creativity: 7, Technical: 9, Teamwork: 6, Presentation: 6, Overall: 7.0
+Average Score: 7.0
+
+
+----------------------------------
+Team ID: 111
+Name: Cloud Ninjas
+University: UTP
+Category: Cloud Computing
+Status: Removed
+Competitors:
+Scores:
+   Judge: Judge, Creativity: 6, Technical: 9, Teamwork: 10, Presentation: 9, Overall: 8.5
+Average Score: 8.5
+
+
+----------------------------------
+Team ID: 112
+Name: Byte Force
+University: IIUM
+Category: Web Development
+Status: Active
+Competitors:
+   S10015,ong.junwei@uni.my,126767678,true,112
+   S10016,chloe105@segi4u.my,123456057,false,112
+   S10017,noah105@segi4u.my,123456035,false,112
+   S10018,emma105@inti.my,193456009,false,112
+Scores:
+   Judge: Judge, Creativity: 1, Technical: 4, Teamwork: 4, Presentation: 2, Overall: 2.75
+Average Score: 2.75
+
+
+----------------------------------
+Team ID: 113
+Name: Algo Masters
+University: UMT
+Category: Artificial Intelligence
+Status: Active
+Competitors:
+   S10029,lee.suzy2@segi4u.my,144252702,false,113
+   S10030,hanis.farhana3@segi4u.my,143830870,true,113
+   S10031,ahmad.rafiq@segi4u.my,143409037,true,113
+   S10032,jason.tan@segi4u.my,142987205,false,113
+Scores:
+   Judge: Judge, Creativity: 2, Technical: 3, Teamwork: 6, Presentation: 5, Overall: 4.0
+Average Score: 4.0
+
+
+----------------------------------
+Team ID: 115
+Name: Green Techies
+University: USIM
+Category: Sustainability Tech
+Status: Removed
+Competitors:
+Scores:
+   Judge: Judge, Creativity: 4, Technical: 7, Teamwork: 7, Presentation: 8, Overall: 6.5
+Average Score: 6.5
+
+
+----------------------------------
+Team ID: 116
+Name: Digital Pioneers
+University: USM
+Category: Mobile Applications
+Status: Active
+Competitors:
+Scores:
+   Judge: Judge, Creativity: 3, Technical: 4, Teamwork: 6, Presentation: 5, Overall: 4.5
+Average Score: 4.5
+
+
+----------------------------------
+Team ID: 117
+Name: NextGen Coders
+University: UMS
+Category: Cybersecurity
+Status: Active
+Competitors:
+   S10019,jack106@inti.my,168456895,true,117
+   S10027,nur.fadhilah2@inti.my,145096366,false,117
+   S10028,amir.fadzil2@inti.my,144674534,false,117
+Scores:
+   Judge: Judge, Creativity: 4, Technical: 9, Teamwork: 9, Presentation: 10, Overall: 8.0
+Average Score: 8.0
+
+
+----------------------------------
+Team ID: 118
+Name: App Gurus
+University: UiTM
+Category: Mobile Applications
+Status: Active
+Competitors:
+Scores:
+   Judge: Judge, Creativity: 5, Technical: 9, Teamwork: 2, Presentation: 4, Overall: 5.0
+Average Score: 5.0
+
+
+----------------------------------
+Team ID: 119
+Name: Vision Coders
+University: UKM
+Category: Artificial Intelligence
+Status: Removed
+Competitors:
+Scores:
+   Judge: Judge, Creativity: 6, Technical: 2, Teamwork: 5, Presentation: 8, Overall: 5.25
+Average Score: 5.25
+
+
+----- SUMMARY -----
+Top Team: Cloud Ninjas (Avg Score: 8.5)
+Overall Average Score: 5.22
+Score Frequency:
+0: 0
+1: 3
+2: 12
+3: 2
+4: 10
+5: 10
+6: 11
+7: 6
+8: 4
+9: 8
+10: 2
